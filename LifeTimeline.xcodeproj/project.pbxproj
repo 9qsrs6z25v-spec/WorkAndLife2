@@ -1,0 +1,820 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F10001AA /* CarRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000101; };
+		F10001AB /* Expense.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000102; };
+		F10001AC /* HealthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000103; };
+		F10001AD /* LifeEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000104; };
+		F10001AE /* RealEstate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000105; };
+		F10001AF /* StockRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000106; };
+		F10001B0 /* WealthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000107; };
+		F10001B1 /* DataContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000108; };
+		F10001B2 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000109; };
+		F10001B3 /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010A; };
+		F10001B4 /* AddLifeEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010B; };
+		F10001B5 /* AssetHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010C; };
+		F10001B6 /* CarListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010D; };
+		F10001B7 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010E; };
+		F10001B8 /* ExpenseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010F; };
+		F10001B9 /* ExpenseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000110; };
+		F10001BA /* HealthListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000111; };
+		F10001BB /* LifeEventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000112; };
+		F10001BC /* RealEstateListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000113; };
+		F10001BD /* StockListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000114; };
+		F10001BE /* TimelineListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000115; };
+		F10001BF /* WealthListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000116; };
+		F10001C0 /* LifeTimelineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000117; };
+		F10001C1 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000118; };
+		F10001C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1000130; };
+		F20001AA /* CarRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000101; };
+		F20001AB /* Expense.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000102; };
+		F20001AC /* HealthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000103; };
+		F20001AD /* LifeEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000104; };
+		F20001AE /* RealEstate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000105; };
+		F20001AF /* StockRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000106; };
+		F20001B0 /* WealthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000107; };
+		F20001B1 /* DataContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000108; };
+		F20001B2 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000109; };
+		F20001B3 /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010A; };
+		F20001B4 /* AddLifeEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010B; };
+		F20001B5 /* AssetHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010C; };
+		F20001B6 /* CarListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010D; };
+		F20001B7 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010E; };
+		F20001B8 /* ExpenseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010F; };
+		F20001B9 /* ExpenseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000110; };
+		F20001BA /* HealthListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000111; };
+		F20001BB /* LifeEventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000112; };
+		F20001BC /* RealEstateListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000113; };
+		F20001BD /* StockListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000114; };
+		F20001BE /* TimelineListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000115; };
+		F20001BF /* WealthListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000116; };
+		F20001C0 /* LifeTimelineWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000119; };
+		F20001C1 /* WatchHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100011A; };
+		F20001C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1000131; };
+		F30001AA /* CarRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000101; };
+		F30001AB /* Expense.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000102; };
+		F30001AC /* HealthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000103; };
+		F30001AD /* LifeEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000104; };
+		F30001AE /* RealEstate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000105; };
+		F30001AF /* StockRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000106; };
+		F30001B0 /* WealthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000107; };
+		F30001B1 /* DataContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000108; };
+		F30001B2 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000109; };
+		F30001B3 /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010A; };
+		F30001B4 /* AddLifeEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010B; };
+		F30001B5 /* AssetHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010C; };
+		F30001B6 /* CarListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010D; };
+		F30001B7 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010E; };
+		F30001B8 /* ExpenseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100010F; };
+		F30001B9 /* ExpenseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000110; };
+		F30001BA /* HealthListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000111; };
+		F30001BB /* LifeEventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000112; };
+		F30001BC /* RealEstateListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000113; };
+		F30001BD /* StockListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000114; };
+		F30001BE /* TimelineListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000115; };
+		F30001BF /* WealthListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000116; };
+		F30001C0 /* LifeTimelineTVApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100011B; };
+		F30001C1 /* TVHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100011C; };
+		F30001C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1000132; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F1000101 /* CarRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarRecord.swift; sourceTree = "<group>"; };
+		F1000102 /* Expense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense.swift; sourceTree = "<group>"; };
+		F1000103 /* HealthRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthRecord.swift; sourceTree = "<group>"; };
+		F1000104 /* LifeEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeEvent.swift; sourceTree = "<group>"; };
+		F1000105 /* RealEstate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealEstate.swift; sourceTree = "<group>"; };
+		F1000106 /* StockRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockRecord.swift; sourceTree = "<group>"; };
+		F1000107 /* WealthRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WealthRecord.swift; sourceTree = "<group>"; };
+		F1000108 /* DataContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataContainer.swift; sourceTree = "<group>"; };
+		F1000109 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		F100010A /* AddExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddExpenseView.swift; sourceTree = "<group>"; };
+		F100010B /* AddLifeEventView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddLifeEventView.swift; sourceTree = "<group>"; };
+		F100010C /* AssetHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetHubView.swift; sourceTree = "<group>"; };
+		F100010D /* CarListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarListView.swift; sourceTree = "<group>"; };
+		F100010E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		F100010F /* ExpenseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseDetailView.swift; sourceTree = "<group>"; };
+		F1000110 /* ExpenseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseListView.swift; sourceTree = "<group>"; };
+		F1000111 /* HealthListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthListView.swift; sourceTree = "<group>"; };
+		F1000112 /* LifeEventDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeEventDetailView.swift; sourceTree = "<group>"; };
+		F1000113 /* RealEstateListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealEstateListView.swift; sourceTree = "<group>"; };
+		F1000114 /* StockListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockListView.swift; sourceTree = "<group>"; };
+		F1000115 /* TimelineListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineListView.swift; sourceTree = "<group>"; };
+		F1000116 /* WealthListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WealthListView.swift; sourceTree = "<group>"; };
+		F1000117 /* LifeTimelineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTimelineApp.swift; sourceTree = "<group>"; };
+		F1000118 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		F1000119 /* LifeTimelineWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTimelineWatchApp.swift; sourceTree = "<group>"; };
+		F100011A /* WatchHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHomeView.swift; sourceTree = "<group>"; };
+		F100011B /* LifeTimelineTVApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTimelineTVApp.swift; sourceTree = "<group>"; };
+		F100011C /* TVHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVHomeView.swift; sourceTree = "<group>"; };
+		F1000130 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F1000131 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F1000132 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D4E5F60011 /* LifeTimeline.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LifeTimeline.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F60012 /* LifeTimelineWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LifeTimelineWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F60013 /* LifeTimelineTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LifeTimelineTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D4E5F60021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F60022 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F60023 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F1000200 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				F1000201 /* LifeTimeline */,
+				F1000210 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F1000201 /* LifeTimeline */ = {
+			isa = PBXGroup;
+			children = (
+				F1000202 /* Shared */,
+				F1000205 /* iOS */,
+				F1000206 /* WatchApp */,
+				F1000207 /* TVApp */,
+				F1000130 /* Assets.xcassets */,
+			);
+			path = LifeTimeline;
+			sourceTree = "<group>";
+		};
+		F1000202 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F1000203 /* Models */,
+				F1000204 /* Utils */,
+				F1000208 /* Views */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F1000203 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F1000101 /* CarRecord.swift */,
+				F1000102 /* Expense.swift */,
+				F1000103 /* HealthRecord.swift */,
+				F1000104 /* LifeEvent.swift */,
+				F1000105 /* RealEstate.swift */,
+				F1000106 /* StockRecord.swift */,
+				F1000107 /* WealthRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F1000204 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				F1000108 /* DataContainer.swift */,
+				F1000109 /* Formatters.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		F1000208 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F100010A /* AddExpenseView.swift */,
+				F100010B /* AddLifeEventView.swift */,
+				F100010C /* AssetHubView.swift */,
+				F100010D /* CarListView.swift */,
+				F100010E /* DashboardView.swift */,
+				F100010F /* ExpenseDetailView.swift */,
+				F1000110 /* ExpenseListView.swift */,
+				F1000111 /* HealthListView.swift */,
+				F1000112 /* LifeEventDetailView.swift */,
+				F1000113 /* RealEstateListView.swift */,
+				F1000114 /* StockListView.swift */,
+				F1000115 /* TimelineListView.swift */,
+				F1000116 /* WealthListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F1000205 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				F1000117 /* LifeTimelineApp.swift */,
+				F1000118 /* MainTabView.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		F1000206 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				F1000119 /* LifeTimelineWatchApp.swift */,
+				F100011A /* WatchHomeView.swift */,
+				F1000131 /* Assets.xcassets */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		F1000207 /* TVApp */ = {
+			isa = PBXGroup;
+			children = (
+				F100011B /* LifeTimelineTVApp.swift */,
+				F100011C /* TVHomeView.swift */,
+				F1000132 /* Assets.xcassets */,
+			);
+			path = TVApp;
+			sourceTree = "<group>";
+		};
+		F1000210 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F60011 /* LifeTimeline.app */,
+				A1B2C3D4E5F60012 /* LifeTimelineWatch.app */,
+				A1B2C3D4E5F60013 /* LifeTimelineTV.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3D4E5F60001 /* LifeTimeline */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F60041;
+			buildPhases = (
+				A1B2C3D4E5F60031 /* Sources */,
+				A1B2C3D4E5F60021 /* Frameworks */,
+				A1B2C3D4E5F60051 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeTimeline;
+			productName = LifeTimeline;
+			productReference = A1B2C3D4E5F60011 /* LifeTimeline.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1B2C3D4E5F60002 /* LifeTimelineWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F60042;
+			buildPhases = (
+				A1B2C3D4E5F60032 /* Sources */,
+				A1B2C3D4E5F60022 /* Frameworks */,
+				A1B2C3D4E5F60052 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeTimelineWatch;
+			productName = LifeTimelineWatch;
+			productReference = A1B2C3D4E5F60012 /* LifeTimelineWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1B2C3D4E5F60003 /* LifeTimelineTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F60043;
+			buildPhases = (
+				A1B2C3D4E5F60033 /* Sources */,
+				A1B2C3D4E5F60023 /* Frameworks */,
+				A1B2C3D4E5F60053 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeTimelineTV;
+			productName = LifeTimelineTV;
+			productReference = A1B2C3D4E5F60013 /* LifeTimelineTV.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F1000300 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1B2C3D4E5F60001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A1B2C3D4E5F60002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A1B2C3D4E5F60003 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F1000301 /* Build configuration list for PBXProject "LifeTimeline" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hant",
+				Base,
+			);
+			mainGroup = F1000200 /* Root */;
+			productRefGroup = F1000210 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D4E5F60001 /* LifeTimeline */,
+				A1B2C3D4E5F60002 /* LifeTimelineWatch */,
+				A1B2C3D4E5F60003 /* LifeTimelineTV */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D4E5F60051 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F10001C2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F60052 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F20001C2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F60053 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F30001C2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D4E5F60031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F10001AA /* CarRecord.swift in Sources */,
+				F10001AB /* Expense.swift in Sources */,
+				F10001AC /* HealthRecord.swift in Sources */,
+				F10001AD /* LifeEvent.swift in Sources */,
+				F10001AE /* RealEstate.swift in Sources */,
+				F10001AF /* StockRecord.swift in Sources */,
+				F10001B0 /* WealthRecord.swift in Sources */,
+				F10001B1 /* DataContainer.swift in Sources */,
+				F10001B2 /* Formatters.swift in Sources */,
+				F10001B3 /* AddExpenseView.swift in Sources */,
+				F10001B4 /* AddLifeEventView.swift in Sources */,
+				F10001B5 /* AssetHubView.swift in Sources */,
+				F10001B6 /* CarListView.swift in Sources */,
+				F10001B7 /* DashboardView.swift in Sources */,
+				F10001B8 /* ExpenseDetailView.swift in Sources */,
+				F10001B9 /* ExpenseListView.swift in Sources */,
+				F10001BA /* HealthListView.swift in Sources */,
+				F10001BB /* LifeEventDetailView.swift in Sources */,
+				F10001BC /* RealEstateListView.swift in Sources */,
+				F10001BD /* StockListView.swift in Sources */,
+				F10001BE /* TimelineListView.swift in Sources */,
+				F10001BF /* WealthListView.swift in Sources */,
+				F10001C0 /* LifeTimelineApp.swift in Sources */,
+				F10001C1 /* MainTabView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F60032 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F20001AA /* CarRecord.swift in Sources */,
+				F20001AB /* Expense.swift in Sources */,
+				F20001AC /* HealthRecord.swift in Sources */,
+				F20001AD /* LifeEvent.swift in Sources */,
+				F20001AE /* RealEstate.swift in Sources */,
+				F20001AF /* StockRecord.swift in Sources */,
+				F20001B0 /* WealthRecord.swift in Sources */,
+				F20001B1 /* DataContainer.swift in Sources */,
+				F20001B2 /* Formatters.swift in Sources */,
+				F20001B3 /* AddExpenseView.swift in Sources */,
+				F20001B4 /* AddLifeEventView.swift in Sources */,
+				F20001B5 /* AssetHubView.swift in Sources */,
+				F20001B6 /* CarListView.swift in Sources */,
+				F20001B7 /* DashboardView.swift in Sources */,
+				F20001B8 /* ExpenseDetailView.swift in Sources */,
+				F20001B9 /* ExpenseListView.swift in Sources */,
+				F20001BA /* HealthListView.swift in Sources */,
+				F20001BB /* LifeEventDetailView.swift in Sources */,
+				F20001BC /* RealEstateListView.swift in Sources */,
+				F20001BD /* StockListView.swift in Sources */,
+				F20001BE /* TimelineListView.swift in Sources */,
+				F20001BF /* WealthListView.swift in Sources */,
+				F20001C0 /* LifeTimelineWatchApp.swift in Sources */,
+				F20001C1 /* WatchHomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F60033 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F30001AA /* CarRecord.swift in Sources */,
+				F30001AB /* Expense.swift in Sources */,
+				F30001AC /* HealthRecord.swift in Sources */,
+				F30001AD /* LifeEvent.swift in Sources */,
+				F30001AE /* RealEstate.swift in Sources */,
+				F30001AF /* StockRecord.swift in Sources */,
+				F30001B0 /* WealthRecord.swift in Sources */,
+				F30001B1 /* DataContainer.swift in Sources */,
+				F30001B2 /* Formatters.swift in Sources */,
+				F30001B3 /* AddExpenseView.swift in Sources */,
+				F30001B4 /* AddLifeEventView.swift in Sources */,
+				F30001B5 /* AssetHubView.swift in Sources */,
+				F30001B6 /* CarListView.swift in Sources */,
+				F30001B7 /* DashboardView.swift in Sources */,
+				F30001B8 /* ExpenseDetailView.swift in Sources */,
+				F30001B9 /* ExpenseListView.swift in Sources */,
+				F30001BA /* HealthListView.swift in Sources */,
+				F30001BB /* LifeEventDetailView.swift in Sources */,
+				F30001BC /* RealEstateListView.swift in Sources */,
+				F30001BD /* StockListView.swift in Sources */,
+				F30001BE /* TimelineListView.swift in Sources */,
+				F30001BF /* WealthListView.swift in Sources */,
+				F30001C0 /* LifeTimelineTVApp.swift in Sources */,
+				F30001C1 /* TVHomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F1000401 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F1000402 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F1000411 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "人生履歷";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifetimeline.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1000412 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "人生履歷";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifetimeline.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F1000421 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "人生履歷";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifetimeline.app.watchapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		F1000422 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "人生履歷";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifetimeline.app.watchapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		F1000431 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "人生履歷";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifetimeline.app.tvapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		F1000432 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "人生履歷";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifetimeline.app.tvapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F1000301 /* Build configuration list for PBXProject "LifeTimeline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000401 /* Debug */,
+				F1000402 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F60041 /* Build configuration list for PBXNativeTarget "LifeTimeline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000411 /* Debug */,
+				F1000412 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F60042 /* Build configuration list for PBXNativeTarget "LifeTimelineWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000421 /* Debug */,
+				F1000422 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F60043 /* Build configuration list for PBXNativeTarget "LifeTimelineTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000431 /* Debug */,
+				F1000432 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F1000300 /* Project object */;
+}

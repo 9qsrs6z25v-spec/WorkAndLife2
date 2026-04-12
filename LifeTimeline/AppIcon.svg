@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A73E8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4A90D9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6C5CE7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="timeline" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#E0E0FF;stop-opacity:0.85" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+
+  <!-- Subtle pattern overlay -->
+  <circle cx="200" cy="180" r="300" fill="#FFFFFF" opacity="0.04"/>
+  <circle cx="850" cy="850" r="350" fill="#000000" opacity="0.06"/>
+
+  <!-- Central timeline vertical line -->
+  <line x1="512" y1="180" x2="512" y2="844" stroke="url(#timeline)" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Timeline nodes (life events) -->
+  <!-- Node 1 - Birth/Star (top) -->
+  <circle cx="512" cy="230" r="32" fill="#FF6B6B" filter="url(#shadow)"/>
+  <polygon points="512,206 518,222 536,222 522,232 527,248 512,238 497,248 502,232 488,222 506,222"
+           fill="#FFFFFF" opacity="0.95"/>
+
+  <!-- Node 2 - Education (left) -->
+  <circle cx="370" cy="360" r="30" fill="#4ECDC4" filter="url(#shadow)"/>
+  <line x1="400" y1="360" x2="512" y2="360" stroke="#FFFFFF" stroke-width="3" opacity="0.4" stroke-dasharray="8,6"/>
+  <!-- Graduation cap -->
+  <polygon points="370,348 345,360 370,372 395,360" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="362" y="340" width="16" height="6" rx="1" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Node 3 - Career (right) -->
+  <circle cx="654" cy="460" r="30" fill="url(#gold)" filter="url(#shadow)"/>
+  <line x1="624" y1="460" x2="512" y2="460" stroke="#FFFFFF" stroke-width="3" opacity="0.4" stroke-dasharray="8,6"/>
+  <!-- Briefcase -->
+  <rect x="640" y="452" width="28" height="20" rx="3" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="648" y="446" width="12" height="8" rx="2" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.9"/>
+
+  <!-- Node 4 - Health/Heart (left) -->
+  <circle cx="370" cy="560" r="30" fill="#FF6B9D" filter="url(#shadow)"/>
+  <line x1="400" y1="560" x2="512" y2="560" stroke="#FFFFFF" stroke-width="3" opacity="0.4" stroke-dasharray="8,6"/>
+  <!-- Heart -->
+  <path d="M370,550 C363,540 350,545 350,555 C350,568 370,578 370,578 C370,578 390,568 390,555 C390,545 377,540 370,550Z"
+        fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Node 5 - Wealth/Home (right) -->
+  <circle cx="654" cy="660" r="30" fill="#45B7D1" filter="url(#shadow)"/>
+  <line x1="624" y1="660" x2="512" y2="660" stroke="#FFFFFF" stroke-width="3" opacity="0.4" stroke-dasharray="8,6"/>
+  <!-- House -->
+  <polygon points="654,645 636,658 640,658 640,675 668,675 668,658 672,658" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="650" y="664" width="8" height="11" fill="#45B7D1"/>
+
+  <!-- Node 6 - Stock/Chart (bottom) -->
+  <circle cx="512" cy="790" r="32" fill="#A29BFE" filter="url(#shadow)"/>
+  <!-- Chart line -->
+  <polyline points="494,800 502,790 512,796 520,778 530,784"
+            fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+
+  <!-- Center circle - "Life" kanji -->
+  <circle cx="512" cy="512" r="80" fill="#FFFFFF" filter="url(#shadow)" opacity="0.95"/>
+  <circle cx="512" cy="512" r="72" fill="url(#bg)" opacity="0.9"/>
+  <text x="512" y="530" font-family="PingFang TC, Heiti TC, STHeiti, sans-serif"
+        font-size="72" font-weight="700" fill="#FFFFFF" text-anchor="middle" opacity="0.95">
+    履
+  </text>
+
+  <!-- Small decorative dots along timeline -->
+  <circle cx="512" cy="300" r="5" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="512" cy="410" r="5" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="512" cy="610" r="5" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="512" cy="730" r="5" fill="#FFFFFF" opacity="0.5"/>
+</svg>
